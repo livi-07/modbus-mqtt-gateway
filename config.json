@@ -1,0 +1,12 @@
+{
+  "broker":   { "host": "127.0.0.1", "port": 1883 },
+  "topicPrefix": "factory",
+  "qos": 1,
+  "retain": true,
+  "pollIntervalMs": 1000,
+  "devices": [
+    { "id": "line1", "host": "127.0.0.1", "port": 5020 },
+    { "id": "line2", "host": "127.0.0.1", "port": 5021 },
+    { "id": "line3", "host": "127.0.0.1", "port": 5022 }
+  ]
+}

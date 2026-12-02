@@ -1,0 +1,13 @@
+# 构建产物
+build*/
+CMakeLists.txt.user*
+*.user
+
+# Qt Creator 本地状态
+.qtcreator/
+
+# MSVC 中间文件
+*.pdb
+*.obj
+*.ilk
+*.exp
