@@ -25,7 +25,7 @@ target_link_libraries(modbus_mqtt_gateway PRIVATE
 
 #每次构建后把config.json拷贝到exe旁边
 add_custom_command(TARGET modbus_mqtt_gateway POST_BUILD
-    COMMAND ${CMAKE_COMMAND}-E copy_if_different
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different
     "${CMAKE_CURRENT_SOURCE_DIR}/config.json"
     "$<TARGET_FILE_DIR:modbus_mqtt_gateway>/config.json")
 
